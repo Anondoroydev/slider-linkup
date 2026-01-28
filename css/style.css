@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+
+li {
+    text-decoration: none;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+.container {
+    width: 1320px;
+    margin: 0 auto;
+} 
+.overly {
+    padding: 280px;
+    background: rgba(0, 0, 0, 0.4);
+} 
+.sliderOne{
+    background: url(../images/01.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.two {
+    background: url(../images/02.jpg); 
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.three {
+    background: url(../images/03.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+.four {
+    background: url(../images/04.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+.five {
+    background: url(../images/05.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+.six {
+    background: url(../images/06.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+}
+
+.prev {
+    position: absolute;
+    color: #ffffff;
+    top: 50%;
+    left: 25px;
+    font-size: 50px;
+    transform: translateY(-50%);
+    z-index: 9999;
+}
+
+.next {
+    position: absolute;
+    color: #ffffff;
+    top: 50%;
+    right: 25px;
+    font-size: 50px;
+    transform: translateY(-50%);
+}
+
+.slick-dots {
+    display: flex;
+    position: absolute;
+    left: 50%;
+    bottom: 25px;
+    transform: translateX(-50%);
+    gap: 20px;
+}
+
+.slick-dots li button {
+    font-size: 0;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+
+}
